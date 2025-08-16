@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap" rel="stylesheet">
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    body{
+      background-color: hsl(47, 88%, 63%);
+      font-family: "Young Serif", serif;
+ 
+    }
+    main{
+      background-color: hsl(0, 0%, 100%);
+      width: 384px;
+      /* height: 522px; */
+      margin: 219px auto;
+      padding: 24px;
+      border-radius: 12px;
+      font-size: 16px;
+      box-shadow: 12px 12px hsl(0, 0%, 7%);
+    }
+    h1{
+      font-size: 16px;
+    }
+    h1:hover{
+      color:hsl(47, 88%, 63%) ;
+    }
+   .illustrator-image{
+      width: 100%;
+      border-radius: 12px;
+
+    }
+    .button{
+      background-color: hsl(47, 88%, 63%);
+      border-radius: 12px;
+      width: 82px;
+      text-align: center;
+      /* height: 29px; */
+      padding:12px;
+      font-weight: bold;
+    }
+    footer{
+      /* padding: 0 ; */
+     
+      display: flex;
+    }
+    footer img{
+      width: 32px;
+ 
+
+    
+    }
+    footer span{
+      padding: 5px 0 0 10px;
+    
+
+    }
+    .main-paragraph{
+     color: hsl(0, 0%, 42%);
+    }
+
+     @media screen and (max-width: 375px) {
+  main {
+    width: 327; /* The width is 100%, when the viewport is 800px or smaller */
+  margin: 26px auto;
+  }
+  </style>
+</head>
+<body>
+
+  <main>
+    <img class="illustrator-image" src="assets/images/illustration-article.svg" alt="illustration-article">
+    <p class="button">Learning</p>
+
+ <p> Published 21 Dec 2023</p>
+
+  <h1>HTML & CSS foundations</h1>
+
+  <p class="main-paragraph">These languages are the backbone of every website, defining structure, content, and presentation.
+</p>
+
+<footer>  <img src="assets/images/image-avatar.webp" alt="avatar"> <span>Greg Hooper</span>
+</footer>
+</main>
+  
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+</body>
+</html>
